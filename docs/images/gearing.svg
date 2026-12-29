@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220" font-family="Helvetica,Arial,sans-serif" role="img"><title>M-06 gear ratios</title><desc>Bar chart of three gear ratios</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="860" height="220" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">M-06 gear ratios</text>
+<text x="24" y="62" font-size="13" fill="#475569" text-anchor="start" font-weight="400">Bigger number: more pull, less top speed. Smaller number: more top speed, hotter motor.</text>
+<text x="170" y="94" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">20T</text>
+<rect x="182" y="78" width="343.99999999999994" height="22" rx="3" fill="#1d4ed8" stroke="none" stroke-width="0"/>
+<text x="536.0" y="94" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">5.8:1   kit</text>
+<text x="170" y="124" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">18T</text>
+<rect x="182" y="108" width="381.9586206896552" height="22" rx="3" fill="#1d4ed8" stroke="none" stroke-width="0"/>
+<text x="573.9586206896552" y="124" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">6.44:1   Sport-Tuned</text>
+<text x="170" y="154" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">16T</text>
+<rect x="182" y="138" width="430.0" height="22" rx="3" fill="#1d4ed8" stroke="none" stroke-width="0"/>
+<text x="622.0" y="154" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">7.25:1   Super Stock</text>
+<text x="24" y="206" font-size="12.5" fill="#475569" text-anchor="start" font-weight="400">From the M-06 manual. Only these three pinions fit.</text>
+</svg>

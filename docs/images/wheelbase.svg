@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" font-family="Helvetica,Arial,sans-serif" role="img"><title>M-06 wheelbase settings</title><desc>Three bars showing 210, 225 and 239 mm wheelbase</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="900" height="300" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">M-06 wheelbase settings</text>
+<text x="90" y="100" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">M-06S</text>
+<line x1="160" y1="95" x2="559.0" y2="95" stroke="#1d4ed8" stroke-width="4"/>
+<circle cx="160" cy="95" r="17" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="559.0" cy="95" r="17" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+<text x="359.5" y="86" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="400">210 mm</text>
+<text x="595.0" y="100" font-size="13" fill="#475569" text-anchor="start" font-weight="400">As drawn in the manual</text>
+<text x="90" y="162" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">M-06M</text>
+<line x1="160" y1="157" x2="587.5" y2="157" stroke="#1d4ed8" stroke-width="4"/>
+<circle cx="160" cy="157" r="17" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="587.5" cy="157" r="17" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+<text x="373.75" y="148" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="400">225 mm</text>
+<text x="623.5" y="162" font-size="13" fill="#475569" text-anchor="start" font-weight="400">Turn B6 as shown in step 29</text>
+<text x="90" y="224" font-size="16" fill="#0f172a" text-anchor="middle" font-weight="700">M-06L</text>
+<line x1="160" y1="219" x2="614.0999999999999" y2="219" stroke="#1d4ed8" stroke-width="4"/>
+<circle cx="160" cy="219" r="17" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+<circle cx="614.0999999999999" cy="219" r="17" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+<text x="387.04999999999995" y="210" font-size="14" fill="#1e293b" text-anchor="middle" font-weight="400">239 mm</text>
+<text x="650.0999999999999" y="224" font-size="13" fill="#475569" text-anchor="start" font-weight="400">Move the right battery post too</text>
+<text x="24" y="284" font-size="12.5" fill="#475569" text-anchor="start" font-weight="400">From Tamiya&#x27;s M-06 manual. Bars are in proportion to each other.</text>
+</svg>

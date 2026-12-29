@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Helvetica,Arial,sans-serif" role="img"><title>M-06 layout (seen from above)</title><desc>Rear motor rear wheel drive car with lengthways battery held by a frame</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="900" height="430" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">M-06 layout (seen from above)</text>
+<rect x="179.0" y="98.0" width="62" height="34" rx="8" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="210" y1="225" x2="210" y2="132.0" stroke="#64748b" stroke-width="3"/>
+<rect x="179.0" y="318.0" width="62" height="34" rx="8" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="210" y1="225" x2="210" y2="318.0" stroke="#64748b" stroke-width="3"/>
+<rect x="609.0" y="98.0" width="62" height="34" rx="8" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="640" y1="225" x2="640" y2="132.0" stroke="#64748b" stroke-width="3"/>
+<rect x="609.0" y="318.0" width="62" height="34" rx="8" fill="#475569" stroke="#0f172a" stroke-width="1.5"/>
+<line x1="640" y1="225" x2="640" y2="318.0" stroke="#64748b" stroke-width="3"/>
+<rect x="40" y="165" width="70" height="120" rx="4" fill="#fecaca" stroke="#334155" stroke-width="1.5"/>
+<text x="75.0" y="230.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Bumper</text>
+<rect x="175" y="190" width="70" height="70" rx="4" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<text x="210.0" y="222.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Front</text>
+<text x="210.0" y="238.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">arms</text>
+<rect x="255" y="190" width="70" height="80" rx="4" fill="#ddd6fe" stroke="#334155" stroke-width="1.5"/>
+<text x="290.0" y="235.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Servo</text>
+<rect x="335" y="185" width="225" height="80" rx="4" fill="#bbf7d0" stroke="#334155" stroke-width="1.5"/>
+<text x="447.5" y="222.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Battery pack, lengthways,</text>
+<text x="447.5" y="238.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">under a brace</text>
+<rect x="335" y="275" width="225" height="38" rx="4" fill="#ddd6fe" stroke="#334155" stroke-width="1.5"/>
+<text x="447.5" y="299.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Receiver and ESC</text>
+<rect x="590" y="180" width="90" height="90" rx="4" fill="#bfdbfe" stroke="#334155" stroke-width="1.5"/>
+<text x="635.0" y="222.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Gearbox,</text>
+<text x="635.0" y="238.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">differential</text>
+<rect x="690" y="185" width="70" height="80" rx="4" fill="#fde68a" stroke="#334155" stroke-width="1.5"/>
+<text x="725.0" y="230.0" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="400">Motor</text>
+<text x="450" y="400" font-size="13" fill="#475569" text-anchor="middle" font-weight="400">The motor hangs behind the driven rear wheels. The gearbox position sets the wheelbase. Not to scale.</text>
+</svg>
